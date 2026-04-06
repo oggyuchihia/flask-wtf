@@ -1,0 +1,43 @@
+<body>
+
+    <h2 style="text-align: center">Registration Form</h2>
+
+    {% for message in form.name.errors %}
+
+    <div>{{ message }}</div>
+
+    {% endfor %}
+
+    <form action="/success" method="POST">
+
+        {{ form.hidden_tag() }}
+
+        <div style="font-size: 18px; font-weight: bold; margin-left: 150px">
+
+            {{ form.name.label }}<br />
+
+            {{ form.name }}<br /><br />
+
+            {{ form.gender.label }}<br />
+
+            {{ form.gender }}<br /><br />
+
+            {{ form.address.label }}<br />
+
+            {{ form.address }}<br /><br />
+
+            {{ form.age.label }}<br />
+
+            {{ form.age }}<br /><br />
+
+            {{ form.language.label }}<br />
+
+            {{ form.language }}<br /><br />
+
+            {{ form.submit }}
+
+        </div>
+
+    </form>
+
+</body>
